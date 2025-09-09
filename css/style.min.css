@@ -1,14 +1,14 @@
 @charset "UTF-8";
 @font-face {
    font-family: "Actay";
-   src: url("/fonts/Actay-Regular.woff") format("woff");
+   src: url("../fonts/Actay-Regular.woff") format("woff");
    font-weight: normal;
    font-style: normal;
    font-display: swap;
 }
 @font-face {
    font-family: "Actay";
-   src: url("/fonts/ActayWide-Bold.woff") format("woff");
+   src: url("../fonts/ActayWide-Bold.woff") format("woff");
    font-weight: bold;
    font-style: normal;
    font-display: swap;
